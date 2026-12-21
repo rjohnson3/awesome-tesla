@@ -72,7 +72,7 @@ Want to contribute? Fork this repository, add your resources and send us a PR.
 ### Web Customization
 
  - [Tesla Wrap Designer](https://tesla-wrap.design) - AI Tesla Paint Shop wrap designer with a 3D preview, PNG export for the Tesla app or USB, and a 5,000+ free wrap gallery.
- - [Tesla Wrap Studio](https://teslawrap.studio/) - Create custom Tesla Paint Shop wraps with AI, edit colors and graphics, preview designs in 3D, and export model-specific PNG files.
+ - [Tesla Wrap Studio](https://teslawrap.studio/) - A beginner-friendly, layer-based wrap editor with panel-by-panel customization, freehand drawing, AI generation, design remixing, and real-time 3D previews.
 
 ## News
 
