@@ -55,6 +55,7 @@ Want to contribute? Fork this repository, add your resources and send us a PR.
  - [qTesla](https://qtes.la/) - Tesla browser based app launcher
  - [Kinetic Tesla Screens](http://www.kinetic.com/teslascreens/) - Cool screens for Tesla browser such as Kitt & The Matrix and more.
  - [Tesla Chargers](https://tesla-chargers.com) - Find nearby Superchargers with stall counts, peak charging speeds, amenities and directions.
+ - [ViewIn](https://viewin.net) - YouTube, live TV, your own IPTV list, Plex and Jellyfin, radio and podcasts in the Tesla browser; on the road, for passengers only. Radio, podcasts and an hour a day of live TV are free, the rest is paid.
 
 
 ## Web Apps
