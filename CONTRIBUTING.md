@@ -28,6 +28,10 @@ Example:
 
 Maintainers may revise wording, move an entry, request evidence, or decline a listing. Listings are not independent security certifications.
 
+## Licensing
+
+By submitting new original material, you agree to make it available under the [Creative Commons Attribution 4.0 International license](LICENSE) and confirm that you are authorized to grant that permission. Respect the scope and third-party exclusions described in [NOTICE.md](NOTICE.md). Do not submit copyrighted material you do not have permission to license.
+
 ## Corrections and maintenance
 
 Please [open an issue](https://github.com/rjohnson3/awesome-tesla/issues/new) or submit a focused PR for changed prices, privacy concerns, dead links and outdated compatibility claims. Older, shut-down or currently unverified resources may be retained in [LEGACY.md](LEGACY.md) rather than removed from the project's history.

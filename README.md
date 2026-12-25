@@ -1,12 +1,12 @@
 # Awesome Tesla [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of apps, tools, developer resources, and communities for Tesla owners and enthusiasts.
+Tesla's battery-electric vehicles, charging infrastructure, and connected vehicle ecosystem.
 
 [![GitHub stars](https://img.shields.io/github/stars/rjohnson3/awesome-tesla?style=flat&logo=github)](https://github.com/rjohnson3/awesome-tesla/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/rjohnson3/awesome-tesla)](https://github.com/rjohnson3/awesome-tesla/commits/master)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Last commit](https://img.shields.io/github/last-commit/rjohnson3/awesome-tesla)](https://github.com/rjohnson3/awesome-tesla/commits)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/rjohnson3/awesome-tesla/pulls)
 
-An independent, community-maintained directory. Not affiliated with or endorsed by Tesla, Inc. Know a useful resource? [Contributions are welcome](CONTRIBUTING.md).
+An independent, community-maintained directory. Not affiliated with or endorsed by Tesla, Inc.
 
 ## Contents
 
@@ -30,7 +30,6 @@ An independent, community-maintained directory. Not affiliated with or endorsed 
 - [Accessories](#accessories)
 - [Clubs and communities](#clubs-and-communities)
 - [Safety and privacy](#safety-and-privacy)
-- [Contributing](#contributing)
 
 ## Official Tesla resources
 
@@ -154,7 +153,7 @@ For discontinued or older resources whose current availability has not been conf
 
 ## Contributing
 
-Help keep this list useful: [read the contribution guidelines](CONTRIBUTING.md), then [submit a pull request](https://github.com/rjohnson3/awesome-tesla/pulls).
+Help keep this list useful: [read the contribution guidelines](CONTRIBUTING.md), then submit a pull request.
 
 Found a broken link, misleading description, or safety or privacy concern? [Open an issue](https://github.com/rjohnson3/awesome-tesla/issues/new).
 
