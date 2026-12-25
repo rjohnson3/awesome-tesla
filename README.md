@@ -1,4 +1,4 @@
-# Awesome Tesla [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Tesla
 
 Tesla's battery-electric vehicles, charging infrastructure, and connected vehicle ecosystem.
 
