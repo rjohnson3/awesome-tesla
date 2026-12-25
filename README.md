@@ -76,7 +76,7 @@ Use Tesla's in-car navigation or the official app to confirm current charger sta
 - [DriveLyrics](https://drivelyrics.com/) - Free, self-hostable AGPL-3.0 synchronized lyrics display. Hosted version requires Google sign-in; Spotify mode requires Premium and your own Spotify developer app. Optional Home Assistant feed; Spotify credentials are stored encrypted according to the project. For parked use only. ([Source](https://github.com/jiaton/drivelyrics))
 - [Kinetic Tesla Screens](https://teslascreens.kinetic.com/) - Novelty screens, dashboards and valet messages for the vehicle browser. For parked use only.
 - [Lyriso](https://lyriso.app/) - Free synchronized lyrics for compatible Tesla media sources, including Spotify and Apple Music. Tesla authorization required; virtual key pairing may be needed. Trip estimates are enabled by default. For parked use only. ([Privacy](https://lyriso.app/privacy))
-- [ViewIn](https://viewin.net/) - Freemium player for radio, podcasts, live TV and personal media libraries (including IPTV, Plex and Jellyfin). Google sign-in required; optional battery checks request Tesla authorization. For parked use only. ([Privacy](https://viewin.net/privacy))
+- [ViewIn](https://viewin.net/) - Freemium player for radio, podcasts, live TV and personal media libraries (including IPTV, Plex and Jellyfin). Account required (Google or email); optional battery checks request Tesla authorization. For parked use only. ([Privacy](https://viewin.net/privacy))
 - [Zen Trips](https://zentrips.app/) - Free ambient animated scenes with a location-free demo mode; no account required. Use the demo while parked, with location disabled. ([Privacy](https://zentrips.app/privacy))
 
 ## Web apps
