@@ -1,0 +1,30 @@
+name: Report a correction
+description: Broken link, stale description, pricing, privacy, compatibility or safety concern
+title: "Correction: "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Resource name or link
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What needs correcting?
+      options:
+        - Broken or redirected link
+        - Pricing or account requirement
+        - Privacy or permissions
+        - Compatibility
+        - Safety concern
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Details and evidence
+      description: Include the observed issue, date, and public documentation. Do not disclose private data or tokens.
+    validations:
+      required: true

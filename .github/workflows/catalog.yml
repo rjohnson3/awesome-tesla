@@ -1,0 +1,21 @@
+name: Validate catalog
+on:
+  pull_request:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Validate JSON and generated outputs
+        run: python3 scripts/build.py --check
+      - name: Check site JavaScript
+        run: node --check docs/assets/app.js
+      - name: Verify catalog and HTML structure
+        run: python3 -m unittest discover -s tests -v

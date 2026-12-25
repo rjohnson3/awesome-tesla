@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awesome Tesla — Independent resource directory</title>
+  <meta name="description" content="Discover Tesla apps, charging tools, vehicle analytics, home energy, customization and developer resources with transparent pricing, permissions and review evidence.">
+  <meta name="theme-color" content="#16161b">
+  <meta property="og:title" content="Awesome Tesla">
+  <meta property="og:description" content="Independent, community-curated resources for Tesla owners and developers.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://raw.githubusercontent.com/rjohnson3/awesome-tesla/master/docs/assets/banner.webp">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to directory</a>
+  <header class="hero">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">A</span> Awesome Tesla</a>
+      <div class="nav-links"><a href="resources.json" download>JSON</a><a href="https://github.com/rjohnson3/awesome-tesla">GitHub</a></div>
+    </nav>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">Independent • Community curated</p>
+      <h1>Discover the Tesla<br>ecosystem.</h1>
+      <p>Apps, charging, analytics, home energy, vehicle care and developer tools — with the information you need before connecting an account.</p>
+      <a class="hero-cta" href="#catalog">Explore the directory <span aria-hidden="true">↓</span></a>
+      <div class="stats"><div><strong>@@TOTAL@@</strong><span>resources</span></div><div><strong>@@CATEGORY_COUNT@@</strong><span>categories</span></div><div><strong>@@REVIEWED@@</strong><span>docs reviewed</span></div></div>
+    </div>
+  </header>
+  <main id="catalog" class="wrap">
+    <div class="catalog-heading"><div><h2>Explore resources</h2><p>Search by app, platform, pricing model, account requirement or topic.</p></div><a class="outline" href="https://github.com/rjohnson3/awesome-tesla/issues/new/choose">Suggest a resource</a></div>
+    <form class="filters" id="filters" role="search" aria-label="Filter resources">
+      <label class="search-label" for="search">Search <input id="search" type="search" autocomplete="off" placeholder="Try TeslaMate, Powerwall, parked entertainment…"></label>
+      <div class="filter-grid">
+        <label for="category">Category<select id="category"><option value="">All categories</option>@@CATEGORY_OPTIONS@@</select></label>
+        <label for="platform">Platform<select id="platform"><option value="">All platforms</option>@@PLATFORM_OPTIONS@@</select></label>
+        <label for="price">Pricing<select id="price"><option value="">All pricing models</option>@@PRICE_OPTIONS@@</select></label>
+        <label for="access">Access<select id="access"><option value="">All account types</option>@@ACCESS_OPTIONS@@</select></label>
+      </div>
+      <div class="filter-footer"><label class="check"><input type="checkbox" id="open-source"> Open source / core</label><label class="check"><input type="checkbox" id="reviewed"> Docs reviewed</label><label class="check"><input type="checkbox" id="recent"> Recently added</label><button type="button" id="reset-filters">Clear filters</button></div>
+    </form>
+    <div class="results-info"><p id="result-count" aria-live="polite">Showing @@TOTAL@@ resources</p><span>Updated @@UPDATED@@</span></div>
+    <aside class="trust"><strong>Drive safely. Share deliberately.</strong> Browser entertainment is parked-only. Documentation review is not a security audit or hands-on test. Grant minimum permissions and review privacy policies. <a href="https://github.com/rjohnson3/awesome-tesla/blob/master/REVIEW.md">Review standards</a></aside>
+    <noscript><p class="trust">Search and filters require JavaScript. All resources remain available below.</p></noscript>
+    <div id="empty" class="empty" hidden><h2>No matching resources</h2><p>Try another search or clear one or more filters.</p><button id="clear-empty" type="button">Clear filters</button></div>
+    @@GROUPS@@
+  </main>
+  <footer class="wrap footer"><div><strong>Awesome Tesla</strong><p>Independent and community-maintained. Not affiliated with Tesla, Inc. No sign-in or analytics code is used by this directory. Hosting and linked providers have their own policies.</p></div><div><a href="https://github.com/rjohnson3/awesome-tesla/blob/master/CONTRIBUTING.md">Contribute</a><a href="https://github.com/rjohnson3/awesome-tesla/blob/master/LEGACY.md">Legacy resources</a><a href="resources.json" download>JSON catalog</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,2136 @@
+{
+  "schema_version": 1,
+  "title": "Awesome Tesla",
+  "description": "An independent, curated directory of Tesla apps, charging, vehicle analytics, customization, energy and developer resources.",
+  "updated_on": "2026-12-25",
+  "categories": [
+    {
+      "id": "official",
+      "name": "Official Tesla resources",
+      "description": "Owner documentation, official apps and account management."
+    },
+    {
+      "id": "charging",
+      "name": "Charging and trip planning",
+      "description": "Plan charging stops and verify a compatible charger before leaving."
+    },
+    {
+      "id": "monitoring",
+      "name": "Vehicle monitoring and analytics",
+      "description": "Vehicle statistics, battery estimates, charging history and alerts."
+    },
+    {
+      "id": "journeys",
+      "name": "Trip journals and family sharing",
+      "description": "Location-sensitive apps for private journeys and consensual sharing."
+    },
+    {
+      "id": "browser",
+      "name": "In-car browser apps",
+      "description": "Entertainment and novelty screens are for safely parked use only."
+    },
+    {
+      "id": "dashcam",
+      "name": "Dashcam and vehicle care",
+      "description": "Keep recordings encrypted where supported; use official viewer for encrypted files."
+    },
+    {
+      "id": "energy",
+      "name": "Home energy and automation",
+      "description": "Wall Connector, Powerwall, solar and authorized smart-home integrations."
+    },
+    {
+      "id": "customization",
+      "name": "Digital customization",
+      "description": "Digital Paint Shop wraps and parked light shows, not physical paint or vinyl."
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping and inventory",
+      "description": "Inventory, VIN and pricing resources."
+    },
+    {
+      "id": "development",
+      "name": "Development and data",
+      "description": "Prefer the official Fleet API; unofficial or older interfaces may break."
+    },
+    {
+      "id": "news",
+      "name": "News and guides",
+      "description": "Editorial coverage, owner guides and technical references."
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories",
+      "description": "Verify fitment, warranty implications and safety before purchase."
+    },
+    {
+      "id": "communities",
+      "name": "Clubs and communities",
+      "description": "Owner forums and enthusiast communities."
+    }
+  ],
+  "resources": [
+    {
+      "id": "tesla-app",
+      "name": "Tesla app",
+      "url": "https://www.tesla.com/support/tesla-app",
+      "category": "official",
+      "description": "Official vehicle and energy controls, charging information and service support. Available on iOS and Android.",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "pricing": "Free",
+      "price_note": "Free download; services or features may have charges.",
+      "access": "Tesla account",
+      "auth": "Tesla account and vehicle/energy authorization.",
+      "handling": "Mixed",
+      "privacy_note": "Official Tesla app; see Tesla privacy notice.",
+      "privacy_url": "https://www.tesla.com/legal/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Commands"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.tesla.com/support/tesla-app"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://www.tesla.com/legal/privacy"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "owner-s-manuals",
+      "name": "Owner's manuals",
+      "url": "https://www.tesla.com/ownersmanual/",
+      "category": "official",
+      "description": "Model- and generation-specific operating and safety documentation.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Public documentation.",
+      "access": "None",
+      "auth": "No account to read.",
+      "handling": "Not applicable",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.tesla.com/ownersmanual/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "find-us",
+      "name": "Find Us",
+      "url": "https://www.tesla.com/findus",
+      "category": "official",
+      "description": "Official map of charging, sales and service locations.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Public location directory.",
+      "access": "None",
+      "auth": "No account to browse; browser location optional.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Location may be shared if enabled.",
+      "privacy_url": "https://www.tesla.com/legal/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Location"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.tesla.com/findus"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://www.tesla.com/legal/privacy"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-service",
+      "name": "Tesla Service",
+      "url": "https://service.tesla.com/",
+      "category": "official",
+      "description": "Repair and maintenance information, service manuals and training.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Varies",
+      "price_note": "Manuals and training/service access may differ.",
+      "access": "Varies",
+      "auth": "Some resources require sign-in or paid access.",
+      "handling": "Provider / cloud",
+      "privacy_note": "",
+      "privacy_url": "https://www.tesla.com/legal/privacy",
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://service.tesla.com/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://www.tesla.com/legal/privacy"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-parts-catalog",
+      "name": "Tesla Parts Catalog",
+      "url": "https://parts.tesla.com/catalogs/",
+      "category": "official",
+      "description": "Official parts reference and fitment information.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Catalog access; parts cost separately.",
+      "access": "Varies",
+      "auth": "Public browsing; account may be needed for transactions.",
+      "handling": "Provider / cloud",
+      "privacy_note": "",
+      "privacy_url": "https://www.tesla.com/legal/privacy",
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://parts.tesla.com/catalogs/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://www.tesla.com/legal/privacy"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "manage-third-party-app-access",
+      "name": "Manage third-party app access",
+      "url": "https://www.tesla.com/support/access-third-party-apps",
+      "category": "official",
+      "description": "Review and revoke permissions granted to connected applications.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Account management guide.",
+      "access": "Tesla account",
+      "auth": "Tesla account for reviewing and revoking access.",
+      "handling": "Not applicable",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.tesla.com/support/access-third-party-apps"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "journeydeck",
+      "name": "JourneyDeck",
+      "url": "https://apps.apple.com/us/app/journeydeck-drive-journal/id6806502526",
+      "category": "journeys",
+      "description": "Local-first iPhone road journal combining GPS routes and optional Apple Music history. Free recording; paid Plus adds history, optional Tessie integration (separate service) and AI connections. Set up before driving.",
+      "platforms": [
+        "iOS"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Free recording; paid Plus adds history, optional Tessie and AI integrations.",
+      "access": "Optional",
+      "auth": "GPS; optional Apple Music, Tessie and AI connections.",
+      "handling": "Mixed",
+      "privacy_note": "Local-first, optional integrations may share data.",
+      "privacy_url": "https://journeydeck.me/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://apps.apple.com/us/app/journeydeck-drive-journal/id6806502526"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://journeydeck.me/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "stats-for-tesla",
+      "name": "Stats for Tesla",
+      "url": "https://apps.apple.com/us/app/stats-for-tesla-model-s-x-3/id1191100729",
+      "category": "monitoring",
+      "description": "Vehicle statistics and monitoring for iOS.",
+      "platforms": [
+        "iOS"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current plan not independently checked.",
+      "access": "Unknown",
+      "auth": "Review current account permissions before connecting.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://apps.apple.com/us/app/stats-for-tesla-model-s-x-3/id1191100729"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "amya",
+      "name": "Amya",
+      "url": "https://amya.app/tesla/",
+      "category": "journeys",
+      "description": "Freemium iPhone family location sharing; paid Amya+ connects via Tesla authorization to share destination, ETA and charge with chosen family members. Developer reports end-to-end encryption; requires location permission.",
+      "platforms": [
+        "iOS"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Free tier; paid Amya+ connects Tesla.",
+      "access": "Tesla OAuth",
+      "auth": "Optional Tesla authorization for Amya+; phone location and consensual family sharing.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Developer reports end-to-end encryption; location is sensitive.",
+      "privacy_url": "https://amya.app/privacy/",
+      "compatibility": null,
+      "cautions": [
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://amya.app/tesla/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://amya.app/privacy/"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "a-better-route-planner",
+      "name": "A Better Route Planner",
+      "url": "https://abetterrouteplanner.com/",
+      "category": "charging",
+      "description": "EV route planning with compatible charging stops and optional live battery data.",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Core route planning free; Premium for Tesla live-data connection.",
+      "access": "Optional",
+      "auth": "Manual planning without linking a vehicle; optional Tesla live data with Premium.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Routes and vehicle telemetry may be handled by the service.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Free/Premium plans",
+            "url": "https://abetterrouteplanner.com/premium/"
+          },
+          {
+            "label": "About",
+            "url": "https://abetterrouteplanner.com/about"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-chargers",
+      "name": "Tesla Chargers",
+      "url": "https://tesla-chargers.com/",
+      "category": "charging",
+      "description": "International Supercharger directory with charging speeds, stall counts, connectors, amenities and directions.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Unknown",
+      "price_note": "No price verified.",
+      "access": "Unknown",
+      "auth": "Review browser permissions.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://tesla-chargers.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "teslasupercharge-me",
+      "name": "TeslaSupercharge.me",
+      "url": "https://teslasupercharge.me/",
+      "category": "charging",
+      "description": "Free US Supercharger directory with city/state search, stall counts, power and estimated charging times; optional browser location. Confirm availability in Tesla navigation.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Free US directory.",
+      "access": "Optional",
+      "auth": "Optional browser location.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Do not grant precise location unless needed.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://teslasupercharge.me/"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-winds-and-elevation",
+      "name": "Tesla Winds and Elevation",
+      "url": "https://teslawinds.com/",
+      "category": "charging",
+      "description": "Browser display of wind, elevation, road grade and course for compatible vehicles; requires OpenWeatherMap and GeoNames credentials.",
+      "platforms": [
+        "Web",
+        "In-car browser"
+      ],
+      "pricing": "Varies",
+      "price_note": "External API plans may vary.",
+      "access": "Developer/API credentials",
+      "auth": "OpenWeatherMap and GeoNames credentials.",
+      "handling": "Mixed",
+      "privacy_note": "Third-party APIs receive requests; review terms.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Parked setup",
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://teslawinds.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tezlab",
+      "name": "TezLab",
+      "url": "https://tezlabapp.com/",
+      "category": "monitoring",
+      "description": "Mobile vehicle tracking, battery and charging insights, and trip history.",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Free app; paid Pro for advanced analytics and history.",
+      "access": "Tesla OAuth",
+      "auth": "TezLab account and Tesla authorization; review any command scopes.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Provider reports encrypted Tesla tokens on its servers.",
+      "privacy_url": "https://www.tezlabapp.com/policy/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Location",
+        "Commands"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Plans",
+            "url": "https://www.tezlabapp.com/subscribe"
+          },
+          {
+            "label": "Privacy",
+            "url": "https://www.tezlabapp.com/policy/privacy"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "drivelyrics",
+      "name": "DriveLyrics",
+      "url": "https://drivelyrics.com/",
+      "category": "browser",
+      "description": "Free, self-hostable AGPL-3.0 synchronized lyrics display. Hosted version requires Google sign-in; Spotify mode requires Premium and your own Spotify developer app. Optional Home Assistant feed; Spotify credentials are stored encrypted according to the project. For parked use only.",
+      "platforms": [
+        "In-car browser",
+        "Self-hosted"
+      ],
+      "pricing": "Free",
+      "price_note": "Free AGPL-3.0; Spotify mode requires Spotify Premium and your own developer app.",
+      "access": "Other account",
+      "auth": "Hosted Google sign-in; optional Spotify and Home Assistant connections.",
+      "handling": "Mixed",
+      "privacy_note": "Project states Spotify tokens are encrypted; self-hosting is available.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Parked only"
+      ],
+      "open_source": "AGPL-3.0",
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Source and setup",
+            "url": "https://github.com/jiaton/drivelyrics"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "kinetic-tesla-screens",
+      "name": "Kinetic Tesla Screens",
+      "url": "https://teslascreens.kinetic.com/",
+      "category": "browser",
+      "description": "Novelty screens, dashboards and valet messages for the vehicle browser. For parked use only.",
+      "platforms": [
+        "In-car browser"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current pricing not checked.",
+      "access": "Unknown",
+      "auth": "Do not grant unnecessary permissions.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Parked only"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://teslascreens.kinetic.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "lyriso",
+      "name": "Lyriso",
+      "url": "https://lyriso.app/",
+      "category": "browser",
+      "description": "Free synchronized lyrics for compatible Tesla media sources, including Spotify and Apple Music. Tesla authorization required; virtual key pairing may be needed. Trip estimates are enabled by default. For parked use only.",
+      "platforms": [
+        "In-car browser"
+      ],
+      "pricing": "Free",
+      "price_note": "Free synchronized lyrics.",
+      "access": "Tesla OAuth",
+      "auth": "Tesla authorization; virtual key pairing may be required.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Trip estimates enabled by default; review location and Tesla scopes.",
+      "privacy_url": "https://lyriso.app/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Parked only",
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://lyriso.app/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://lyriso.app/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "viewin",
+      "name": "ViewIn",
+      "url": "https://viewin.net/",
+      "category": "browser",
+      "description": "Freemium player for radio, podcasts, live TV and personal media libraries (including IPTV, Plex and Jellyfin). Google sign-in required; optional battery checks request Tesla authorization. For parked use only.",
+      "platforms": [
+        "In-car browser",
+        "Web"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Free and paid features; review current plan.",
+      "access": "Other account",
+      "auth": "Google sign-in; optional Tesla authorization for battery checks.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Personal media library details and account information may be sensitive.",
+      "privacy_url": "https://viewin.net/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Parked only",
+        "Sensitive media"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://viewin.net/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://viewin.net/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "zen-trips",
+      "name": "Zen Trips",
+      "url": "https://zentrips.app/",
+      "category": "browser",
+      "description": "Free ambient animated scenes with a location-free demo mode; no account required. Use the demo while parked, with location disabled.",
+      "platforms": [
+        "In-car browser",
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Free location-off demo.",
+      "access": "None",
+      "auth": "No account; use demo without geolocation.",
+      "handling": "Mixed",
+      "privacy_note": "The demo does not require location; do not enable precise location for entertainment.",
+      "privacy_url": "https://zentrips.app/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Parked only"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://zentrips.app/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://zentrips.app/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "teslafi",
+      "name": "TeslaFi",
+      "url": "https://www.teslafi.com/",
+      "category": "monitoring",
+      "description": "Cloud-based trip and charging history, vehicle statistics, and optional scheduled commands using the official Fleet API.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Paid",
+      "price_note": "Subscription after trial; see provider's pricing.",
+      "access": "Tesla OAuth",
+      "auth": "Official Fleet API OAuth; command access depends on granted scopes.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Stores vehicle trip and charging history; provider describes data deletion and 2FA.",
+      "privacy_url": "https://www.teslafi.com/security.php",
+      "compatibility": null,
+      "cautions": [
+        "Location",
+        "Commands"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Pricing",
+            "url": "https://about.teslafi.com/"
+          },
+          {
+            "label": "Security and permissions",
+            "url": "https://www.teslafi.com/security.php"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "teslamate",
+      "name": "TeslaMate",
+      "url": "https://github.com/teslamate-org/teslamate",
+      "category": "monitoring",
+      "description": "Self-hosted vehicle data logger with local database, dashboards and MQTT integration. Former repository address redirects to the current project.",
+      "platforms": [
+        "Self-hosted",
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Free software; hosting and optional Fleet API access can cost.",
+      "access": "Developer/API credentials",
+      "auth": "Requires Tesla tokens; setup uses Owner API by default according to docs.",
+      "handling": "Mixed",
+      "privacy_note": "Local database and dashboard; configure access control and limit egress; geocoding may call external services.",
+      "privacy_url": null,
+      "compatibility": "Verify current Tesla API support and installation documentation.",
+      "cautions": [
+        "Location",
+        "Legacy API"
+      ],
+      "open_source": "AGPL-3.0",
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Token documentation",
+            "url": "https://docs.teslamate.org/docs/installation/tokens/"
+          },
+          {
+            "label": "Security and integrations FAQ",
+            "url": "https://docs.teslamate.org/docs/faq/"
+          },
+          {
+            "label": "Repository",
+            "url": "https://github.com/teslamate-org/teslamate"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "wattsonbot",
+      "name": "WattsonBot",
+      "url": "https://wattsonbot.org/",
+      "category": "monitoring",
+      "description": "Tesla alerts and statistics in Telegram, including charging, battery, tire pressure and drive summaries.",
+      "platforms": [
+        "Other"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current subscription terms not rechecked.",
+      "access": "Other account",
+      "auth": "Telegram; exact Tesla scopes not rechecked.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Trip and vehicle telemetry are sensitive.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://wattsonbot.org/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "teslatracker",
+      "name": "TeslaTracker",
+      "url": "https://teslatracker.com/",
+      "category": "shopping",
+      "description": "Free US new and used Tesla inventory search, price history, price-drop alerts, market statistics and VIN decoder; account required for alerts.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Free US inventory; account for alerts.",
+      "access": "Optional",
+      "auth": "Account for price-drop alerts; no vehicle connection needed for inventory.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Review account/contact information and VIN handling.",
+      "privacy_url": "https://teslatracker.com/privacy",
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://teslatracker.com/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://teslatracker.com/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "frunklab",
+      "name": "FrunkLab",
+      "url": "https://www.frunklab.com/",
+      "category": "customization",
+      "description": "Digital Paint Shop wrap editor, 3D previews and lock chime library; free design tools and limited AI generations, with paid credit packs. Account and uploads may be stored.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Free design/limited AI, paid credits.",
+      "access": "Optional",
+      "auth": "Account for some functionality; uploads may be stored.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Design uploads may be processed in cloud services.",
+      "privacy_url": "https://www.frunklab.com/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Sensitive media"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.frunklab.com/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://www.frunklab.com/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-wrap-ai",
+      "name": "Tesla Wrap AI",
+      "url": "https://teslawrapai.com/",
+      "category": "customization",
+      "description": "Free manual digital wrap editing and PNG export with sign-in; premium gallery and AI generation use credits. AI-generated images use public URLs.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Free manual editing/export with sign-in; AI/premium gallery uses credits.",
+      "access": "Other account",
+      "auth": "Sign-in for editing/export; no vehicle permission documented.",
+      "handling": "Provider / cloud",
+      "privacy_note": "AI-generated image URLs are public; avoid private content.",
+      "privacy_url": "https://teslawrapai.com/privacy-policy",
+      "compatibility": null,
+      "cautions": [
+        "Sensitive media"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://teslawrapai.com/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://teslawrapai.com/privacy-policy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-wrap-designer",
+      "name": "Tesla Wrap Designer",
+      "url": "https://tesla-wrap.design/",
+      "category": "customization",
+      "description": "Digital wrap gallery and AI design tools with 3D preview and Paint Shop PNG exports; some designs or features are paid.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Some designs/features paid.",
+      "access": "Unknown",
+      "auth": "Current account requirements not checked.",
+      "handling": "Unknown",
+      "privacy_note": "Treat uploaded images as sensitive.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Sensitive media"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://tesla-wrap.design/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-wrap-studio",
+      "name": "Tesla Wrap Studio",
+      "url": "https://teslawrap.studio/",
+      "category": "customization",
+      "description": "Browser-based digital wrap gallery, layered panel editor, 3D previews and Paint Shop PNG exports; membership features and paid AI credits. Uploaded images and designs may be processed by cloud and AI services.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Membership features and paid AI credits.",
+      "access": "Other account",
+      "auth": "Membership/AI features may require sign-in.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Uploads may be processed by cloud and AI services.",
+      "privacy_url": "https://teslawrap.studio/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Sensitive media"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://teslawrap.studio/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://teslawrap.studio/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-fleet-api",
+      "name": "Tesla Fleet API",
+      "url": "https://developer.tesla.com/docs/fleet-api/",
+      "category": "development",
+      "description": "Official API for vehicle and energy information, telemetry and authorized commands. Start here for new integrations.",
+      "platforms": [
+        "API"
+      ],
+      "pricing": "Usage-based",
+      "price_note": "Official usage-based billing; personal credit and limits may vary.",
+      "access": "Developer/API credentials",
+      "auth": "Tesla developer registration, OAuth scopes and virtual keys where required.",
+      "handling": "Mixed",
+      "privacy_note": "Authorized apps may process precise vehicle/energy data; minimize scopes.",
+      "privacy_url": "https://www.tesla.com/legal/privacy",
+      "compatibility": null,
+      "cautions": [
+        "Commands",
+        "Location"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://developer.tesla.com/docs/fleet-api/"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://www.tesla.com/legal/privacy"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "fleet-telemetry",
+      "name": "Fleet Telemetry",
+      "url": "https://github.com/teslamotors/fleet-telemetry",
+      "category": "development",
+      "description": "Tesla's reference server for streaming vehicle signals.",
+      "platforms": [
+        "Self-hosted",
+        "API"
+      ],
+      "pricing": "Varies",
+      "price_note": "Reference server; hosting and API usage may cost.",
+      "access": "Developer/API credentials",
+      "auth": "Tesla Fleet API and signed setup appropriate to vehicle.",
+      "handling": "Mixed",
+      "privacy_note": "Protect configured data and credentials.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Location"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://github.com/teslamotors/fleet-telemetry"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "vehicle-command-sdk",
+      "name": "Vehicle Command SDK",
+      "url": "https://github.com/teslamotors/vehicle-command",
+      "category": "development",
+      "description": "Official tooling for authenticated vehicle commands.",
+      "platforms": [
+        "API",
+        "Self-hosted"
+      ],
+      "pricing": "Varies",
+      "price_note": "Reference tooling; API/hosting usage may cost.",
+      "access": "Developer/API credentials",
+      "auth": "Authorized signed commands and virtual keys.",
+      "handling": "Mixed",
+      "privacy_note": "Protect private keys and tokens; authorize only your own vehicle.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Commands"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://github.com/teslamotors/vehicle-command"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-json-api",
+      "name": "Tesla JSON API",
+      "url": "https://tesla-api.timdorr.com/",
+      "category": "development",
+      "description": "Community-maintained reference for the unofficial Owner API.",
+      "platforms": [
+        "Web",
+        "API"
+      ],
+      "pricing": "Free",
+      "price_note": "Public documentation.",
+      "access": "None",
+      "auth": "No account to read; live calls require authorization.",
+      "handling": "Not applicable",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Legacy API"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://tesla-api.timdorr.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-owner-api",
+      "name": "Tesla Owner API",
+      "url": "https://github.com/AdamBoulton/tesla-owner-api",
+      "category": "development",
+      "description": "Unofficial, MIT-licensed OpenAPI 3.0.3 specification and Python CLI for the legacy Owner API. Requires Tesla OAuth for live calls; stores tokens locally and can send vehicle commands. Prefer the official Fleet API for new integrations.",
+      "platforms": [
+        "API",
+        "Desktop"
+      ],
+      "pricing": "Free",
+      "price_note": "MIT open-source SDK/CLI; API usage may vary.",
+      "access": "Developer/API credentials",
+      "auth": "Tesla OAuth for live calls; tokens stored locally.",
+      "handling": "Mixed",
+      "privacy_note": "Protect local tokens; supports commands.",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [
+        "Commands",
+        "Legacy API"
+      ],
+      "open_source": "MIT",
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Source and license",
+            "url": "https://github.com/AdamBoulton/tesla-owner-api"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-api-ruby",
+      "name": "Tesla API (Ruby)",
+      "url": "https://github.com/timdorr/tesla-api",
+      "category": "development",
+      "description": "Ruby client for the unofficial Owner API; legacy compatibility may vary.",
+      "platforms": [
+        "API"
+      ],
+      "pricing": "Free",
+      "price_note": "MIT open-source Ruby library.",
+      "access": "Developer/API credentials",
+      "auth": "Unofficial API; review token handling.",
+      "handling": "Unknown",
+      "privacy_note": "Legacy compatibility and security properties not confirmed.",
+      "privacy_url": null,
+      "compatibility": "Legacy API; current vehicle support not established.",
+      "cautions": [
+        "Legacy API"
+      ],
+      "open_source": "MIT",
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://github.com/timdorr/tesla-api"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-oe-cross-reference",
+      "name": "Tesla OE Cross Reference",
+      "url": "https://github.com/maplev-ca/tesla-oe-cross-reference",
+      "category": "development",
+      "description": "MapleV's Model 3/Y collision and suspension parts dataset in CSV/JSON (CC BY 4.0 except Partslink identifiers). Confirm fitment with Tesla's official catalog.",
+      "platforms": [
+        "Data"
+      ],
+      "pricing": "Free",
+      "price_note": "CC BY 4.0 dataset, excluding Partslink identifiers.",
+      "access": "None",
+      "auth": "No account to read public files.",
+      "handling": "Not applicable",
+      "privacy_note": "Public parts identifiers, not personal vehicle data.",
+      "privacy_url": null,
+      "compatibility": "Model 3/Y; verify fitment with Tesla.",
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Dataset and license",
+            "url": "https://github.com/maplev-ca/tesla-oe-cross-reference"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "autoblog",
+      "name": "Autoblog",
+      "url": "https://www.autoblog.com/tesla/news/",
+      "category": "news",
+      "description": "Tesla and automotive news.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current terms not rechecked.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.autoblog.com/tesla/news/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "electrek",
+      "name": "Electrek",
+      "url": "https://electrek.co/guides/tesla/",
+      "category": "news",
+      "description": "Tesla, EV and energy reporting.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current terms not rechecked.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://electrek.co/guides/tesla/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "teslatap",
+      "name": "TeslaTap",
+      "url": "https://teslatap.com/",
+      "category": "news",
+      "description": "Owner guides, features, technical references and tips.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current terms not rechecked.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://teslatap.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "teslarati",
+      "name": "Teslarati",
+      "url": "https://www.teslarati.com/",
+      "category": "news",
+      "description": "Tesla news and vehicle updates.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current terms not rechecked.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.teslarati.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "evannex",
+      "name": "EVANNEX",
+      "url": "https://evannex.com/",
+      "category": "accessories",
+      "description": "Aftermarket Tesla accessories.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Varies",
+      "price_note": "Goods are paid; check seller prices.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://evannex.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "for-my-tesla",
+      "name": "For My Tesla",
+      "url": "https://www.formytesla.com/",
+      "category": "accessories",
+      "description": "Floor mats and other vehicle accessories.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Varies",
+      "price_note": "Goods are paid; check seller prices.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.formytesla.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "rpm-tesla",
+      "name": "RPM Tesla",
+      "url": "https://www.rpmtesla.com/",
+      "category": "accessories",
+      "description": "Aftermarket Tesla accessories.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Varies",
+      "price_note": "Goods are paid; check seller prices.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.rpmtesla.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "taptes",
+      "name": "Taptes",
+      "url": "https://www.taptes.com/",
+      "category": "accessories",
+      "description": "Tesla interior, exterior and related accessories.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Varies",
+      "price_note": "Goods are paid; check seller prices.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.taptes.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-shop",
+      "name": "Tesla Shop",
+      "url": "https://shop.tesla.com/",
+      "category": "accessories",
+      "description": "Official Tesla accessories, charging equipment and merchandise.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Varies",
+      "price_note": "Goods are paid; check seller prices.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://shop.tesla.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-motors-club",
+      "name": "Tesla Motors Club",
+      "url": "https://teslamotorsclub.com/",
+      "category": "communities",
+      "description": "Owner forums and community discussions.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current terms not rechecked.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://teslamotorsclub.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tesla-owners-online",
+      "name": "Tesla Owners Online",
+      "url": "https://www.teslaownersonline.com/",
+      "category": "communities",
+      "description": "Owner community and discussions (website availability may vary).",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Unknown",
+      "price_note": "Current terms not rechecked.",
+      "access": "Unknown",
+      "auth": "Public site; account features and policies not rechecked.",
+      "handling": "Unknown",
+      "privacy_note": "",
+      "privacy_url": null,
+      "compatibility": null,
+      "cautions": [],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://www.teslaownersonline.com/"
+          }
+        ]
+      },
+      "added_on": null
+    },
+    {
+      "id": "tessie",
+      "name": "Tessie",
+      "url": "https://www.tessie.com/",
+      "category": "monitoring",
+      "description": "Vehicle analytics, battery and charging reports, alerts, automations and smartwatch controls.",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web",
+        "Watch"
+      ],
+      "pricing": "Paid",
+      "price_note": "Trial; subscription or one-time purchase. Check current plan.",
+      "access": "Tesla OAuth",
+      "auth": "Vehicle Information for data; optional location, Vehicle Commands, Charging Management and energy permissions; virtual key for supported connectivity.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Stores vehicle telemetry, trip history and VIN; vendor describes export/delete and says it does not sell personal information.",
+      "privacy_url": "https://www.tessie.com/privacy",
+      "compatibility": "Model-specific polling/telemetry; iOS, Android, Apple Watch and Wear OS.",
+      "cautions": [
+        "Commands",
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "App Store listing",
+            "url": "https://apps.apple.com/us/app/tessie/id1496718223"
+          },
+          {
+            "label": "Google Play listing",
+            "url": "https://play.google.com/store/apps/details?id=io.tessie.app"
+          },
+          {
+            "label": "Tesla permission details",
+            "url": "https://help.tessie.com/article/120-tesla-account-permissions"
+          },
+          {
+            "label": "Virtual key",
+            "url": "https://help.tessie.com/article/117-virtual-key"
+          },
+          {
+            "label": "Telemetry methods",
+            "url": "https://help.tessie.com/article/118-telemetry-methods"
+          },
+          {
+            "label": "Privacy",
+            "url": "https://www.tessie.com/privacy"
+          },
+          {
+            "label": "Security",
+            "url": "https://www.tessie.com/security"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "plugshare",
+      "name": "PlugShare",
+      "url": "https://www.plugshare.com/",
+      "category": "charging",
+      "description": "Community charger map with station reports, vehicle and connector filters, and trip-planning tools.",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "pricing": "Free",
+      "price_note": "Free map and account; charging itself can cost money.",
+      "access": "Optional",
+      "auth": "Account for saved vehicles, trips and check-ins; app supports anonymous use, no Tesla account required for map browsing.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Policy allows location/device analytics and behavioral tracking; use manual location or deny unnecessary permissions.",
+      "privacy_url": "https://company.plugshare.com/privacy-embed.html",
+      "compatibility": "Filter by vehicle, connector and regional availability; confirm with Tesla navigation and site operator.",
+      "cautions": [
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Getting started and free use",
+            "url": "https://help.plugshare.com/hc/en-us/articles/6017218141587-Get-started-with-PlugShare"
+          },
+          {
+            "label": "Account creation",
+            "url": "https://help.plugshare.com/hc/en-us/articles/6004631656083-Create-Your-PlugShare-Account"
+          },
+          {
+            "label": "Privacy",
+            "url": "https://company.plugshare.com/privacy-embed.html"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "home-assistant-tesla-fleet",
+      "name": "Home Assistant — Tesla Fleet",
+      "url": "https://www.home-assistant.io/integrations/tesla_fleet/",
+      "category": "energy",
+      "description": "Self-hosted smart-home integration using Tesla's official Fleet API for vehicle and energy monitoring and authorized automation.",
+      "platforms": [
+        "Self-hosted",
+        "Web",
+        "API"
+      ],
+      "pricing": "Varies",
+      "price_note": "Integration software available without charge; hardware/hosting and Tesla API usage can cost.",
+      "access": "Developer/API credentials",
+      "auth": "Tesla developer credentials and authenticated OAuth; choose only needed vehicle/energy scopes. Requires securely hosted public key and supported vehicle key setup.",
+      "handling": "Mixed",
+      "privacy_note": "Home Assistant instance stores credentials and data; uses Tesla cloud API. Secure your instance and do not expose dashboards openly.",
+      "privacy_url": null,
+      "compatibility": "Tesla vehicles and energy products; China region unsupported by integration docs; model-specific limitations.",
+      "cautions": [
+        "Commands",
+        "Location"
+      ],
+      "open_source": "Apache-2.0 (Home Assistant Core)",
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Setup, pricing and scopes",
+            "url": "https://www.home-assistant.io/integrations/tesla_fleet/"
+          },
+          {
+            "label": "Fleet API",
+            "url": "https://developer.tesla.com/docs/fleet-api/"
+          },
+          {
+            "label": "Home Assistant Core license",
+            "url": "https://github.com/home-assistant/core/blob/dev/LICENSE.md"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "teslemetry",
+      "name": "Teslemetry",
+      "url": "https://teslemetry.com/",
+      "category": "development",
+      "description": "Managed Fleet API and telemetry access with streaming, webhooks, vehicle data and smart-home integrations.",
+      "platforms": [
+        "Web",
+        "API"
+      ],
+      "pricing": "Paid",
+      "price_note": "Seven-day trial; subscriptions per vehicle or energy site and command-credit usage. See pricing.",
+      "access": "Tesla OAuth",
+      "auth": "Tesla OAuth with selectable vehicle data, location, command, charging and energy scopes; virtual key required for supported streaming/signed commands.",
+      "handling": "Provider / cloud",
+      "privacy_note": "Provider policy states it stores OAuth tokens, VINs, configuration, request logs and optionally cached vehicle/telemetry data.",
+      "privacy_url": "https://teslemetry.com/docs/about/privacy/",
+      "compatibility": "Vehicle and energy products; some legacy vehicles use polling rather than streaming.",
+      "cautions": [
+        "Commands",
+        "Location"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Pricing",
+            "url": "https://teslemetry.com/pricing"
+          },
+          {
+            "label": "OAuth scopes",
+            "url": "https://teslemetry.com/docs/getting-started/initial-setup"
+          },
+          {
+            "label": "Virtual key",
+            "url": "https://teslemetry.com/docs/topics/virtualkey/"
+          },
+          {
+            "label": "Privacy",
+            "url": "https://teslemetry.com/docs/about/privacy/"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "evcc",
+      "name": "evcc",
+      "url": "https://docs.evcc.io/en/",
+      "category": "energy",
+      "description": "Local-first home energy manager for solar-surplus EV charging, charging schedules and compatible Tesla integrations.",
+      "platforms": [
+        "Self-hosted",
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "pricing": "Varies",
+      "price_note": "Core MIT software; some device integrations require paid sponsor tokens; Tesla API and external services may cost.",
+      "access": "Developer/API credentials",
+      "auth": "Tesla integration uses official developer app, OAuth, device/charging/energy scopes and remote access or a proxy for supported controls.",
+      "handling": "Mixed",
+      "privacy_note": "Core runs on local hardware; Tesla integration uses cloud API and the documented remote access setup. Protect credentials and select required scopes.",
+      "privacy_url": null,
+      "compatibility": "Check exact Tesla vehicle, Wall Connector, solar/battery device and EVCC integration; qualified electrical installation only.",
+      "cautions": [
+        "Commands",
+        "Location",
+        "Physical installation"
+      ],
+      "open_source": "MIT core; sponsor-required components excluded",
+      "official": false,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Project docs",
+            "url": "https://docs.evcc.io/en/"
+          },
+          {
+            "label": "Tesla vehicle integration and scopes",
+            "url": "https://docs.evcc.io/en/vehicles/tesla-fleet-api/"
+          },
+          {
+            "label": "Powerwall integration",
+            "url": "https://docs.evcc.io/en/meters/tesla-powerwall-fleet-api/"
+          },
+          {
+            "label": "Source, sponsor and license terms",
+            "url": "https://github.com/evcc-io/evcc"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-dashcam-viewer",
+      "name": "Tesla Dashcam Viewer",
+      "url": "https://dashcam.tesla.com/",
+      "category": "dashcam",
+      "description": "Official browser viewer for encrypted Dashcam and Sentry clips on supported firmware. Browser fetches decryption keys and processes files on-device according to Tesla.",
+      "platforms": [
+        "Web",
+        "Desktop"
+      ],
+      "pricing": "Free",
+      "price_note": "No separate viewing fee documented.",
+      "access": "Tesla account",
+      "auth": "Sign in with a Tesla account that was linked to the vehicle when clips were recorded.",
+      "handling": "Mixed",
+      "privacy_note": "Tesla says footage is not uploaded; decryption keys are fetched from Tesla and files decrypted locally.",
+      "privacy_url": "https://www.tesla.com/legal/privacy",
+      "compatibility": "Supported encrypted USB recordings; use original vehicle or account linked at recording time.",
+      "cautions": [
+        "Sensitive media",
+        "Parked only"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Official USB and encrypted video instructions",
+            "url": "https://www.tesla.com/ownersmanual/modely/en_us/GUID-F311BBCA-2532-4D04-B88C-DBA784ADEE21.html"
+          },
+          {
+            "label": "Tesla privacy notice",
+            "url": "https://www.tesla.com/legal/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-vehicle-safety-and-security-guide",
+      "name": "Tesla vehicle safety and security guide",
+      "url": "https://www.tesla.com/support/vehicle-safety-security-features",
+      "category": "dashcam",
+      "description": "Official overview of Sentry Mode, Dashcam, cameras, USB recording and vehicle security features.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Public guide; feature availability varies.",
+      "access": "None",
+      "auth": "No sign-in needed to read.",
+      "handling": "Not applicable",
+      "privacy_note": "Explains recording and privacy considerations; preserve recording encryption where supported.",
+      "privacy_url": null,
+      "compatibility": "Check model, region and software-specific owner manual.",
+      "cautions": [],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Tesla support",
+            "url": "https://www.tesla.com/support/vehicle-safety-security-features"
+          },
+          {
+            "label": "Privacy",
+            "url": "https://www.tesla.com/legal/privacy"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-battery-health-guide-model-y",
+      "name": "Tesla battery health guide (Model Y)",
+      "url": "https://www.tesla.com/ownersmanual/modely/en_us/",
+      "category": "dashcam",
+      "description": "Official owner manual includes High Voltage Battery Health and the supported in-vehicle health test. Start with Tesla's documented assessment rather than unofficial estimates.",
+      "platforms": [
+        "Web",
+        "Vehicle"
+      ],
+      "pricing": "Free",
+      "price_note": "Public manual; service and electricity may cost separately.",
+      "access": "None",
+      "auth": "No sign-in needed to read the manual.",
+      "handling": "Not applicable",
+      "privacy_note": "No third-party upload or vehicle authorization needed to read the guide.",
+      "privacy_url": null,
+      "compatibility": "Model Y guide; availability depends on hardware/software. Test only when there is a concern, follow exact manual warnings, and never leave occupants in the vehicle.",
+      "cautions": [
+        "Parked only"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "US Model Y manual",
+            "url": "https://www.tesla.com/ownersmanual/modely/en_us/Owners_Manual.pdf#page=199"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-light-show",
+      "name": "Tesla Light Show",
+      "url": "https://github.com/teslamotors/light-show",
+      "category": "customization",
+      "description": "Official guide, xLights project and USB requirements to create custom light shows for compatible vehicles while safely parked.",
+      "platforms": [
+        "Desktop",
+        "Vehicle"
+      ],
+      "pricing": "Free",
+      "price_note": "Public documentation and free xLights software; USB hardware may cost.",
+      "access": "None",
+      "auth": "No Tesla account or vehicle API token needed to create a show.",
+      "handling": "Local",
+      "privacy_note": "Create and transfer files locally. Use only audio you have rights to share; leave clearance around moving closures.",
+      "privacy_url": null,
+      "compatibility": "Model 3/Y, Model S/X 2021+, Cybertruck; software v11.0 or newer, per guide; some features vary.",
+      "cautions": [
+        "Parked only"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Official supported vehicles, USB and safety limits",
+            "url": "https://github.com/teslamotors/light-show"
+          },
+          {
+            "label": "Tesla feature announcement",
+            "url": "https://www.tesla.com/en_AU/blog/introducing-software-v11-0"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-wall-connector",
+      "name": "Tesla Wall Connector",
+      "url": "https://www.tesla.com/support/charging/wall-connector",
+      "category": "energy",
+      "description": "Official home-charging compatibility, installation and Wall Connector setup documentation.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Public guide; hardware and professional installation are paid.",
+      "access": "None",
+      "auth": "No sign-in to read; registered Wall Connector app setup uses Tesla account.",
+      "handling": "Not applicable",
+      "privacy_note": "Do not share home Wi-Fi credentials or expose charging controls.",
+      "privacy_url": null,
+      "compatibility": "Match connector and electrical service; install using a qualified electrician and applicable local requirements.",
+      "cautions": [
+        "Physical installation"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Wall Connector guide",
+            "url": "https://www.tesla.com/support/charging/wall-connector"
+          },
+          {
+            "label": "Wall Connector app setup",
+            "url": "https://www.tesla.com/support/charging/wall-connector/tesla-app"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "tesla-powerwall-owner-documents",
+      "name": "Tesla Powerwall owner documents",
+      "url": "https://www.tesla.com/support/energy/powerwall/documents/documents",
+      "category": "energy",
+      "description": "Official manuals, warranty information and technical specifications for Powerwall, gateways and related energy hardware.",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "Free",
+      "price_note": "Public documentation; equipment and installation cost separately.",
+      "access": "None",
+      "auth": "No account to access public documentation.",
+      "handling": "Not applicable",
+      "privacy_note": "No third-party account connection to read; have qualified professionals handle electrical work.",
+      "privacy_url": null,
+      "compatibility": "Select correct Powerwall generation and regional documents.",
+      "cautions": [
+        "Physical installation"
+      ],
+      "open_source": null,
+      "official": true,
+      "review": {
+        "status": "documentation-reviewed",
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "label": "Powerwall support and documents",
+            "url": "https://www.tesla.com/support/energy/powerwall/documents/documents"
+          }
+        ]
+      },
+      "added_on": "2026-12-25"
+    }
+  ]
+}

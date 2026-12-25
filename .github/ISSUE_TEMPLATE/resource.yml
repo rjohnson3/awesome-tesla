@@ -1,0 +1,59 @@
+name: Suggest a resource
+description: Suggest a Tesla app, tool, guide, integration, or community
+title: "Resource: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Resource name and canonical URL
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Value and compatibility
+      description: What does it do? Which vehicle/platform/region/firmware is supported?
+    validations:
+      required: true
+  - type: textarea
+    id: pricing
+    attributes:
+      label: Pricing and hardware requirements
+      description: Free, freemium, paid, API fees or hardware cost; cite primary sources.
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Accounts, authentication and requested permissions
+      description: Tesla OAuth, location, commands, virtual keys or other account access; link documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and data handling
+      description: Where is data stored or processed? Link the privacy policy or primary documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safe use and testing
+      description: Describe any parked-only, hardware or authorized-use restrictions, and what you personally verified.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your relationship to the resource
+      placeholder: Independent user, developer, employee, or other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I checked for duplicates and have not included referral links, credentials, private footage or personal information.
+          required: true

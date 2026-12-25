@@ -20,4 +20,8 @@ These entries appeared in the directory before its December 2026 refresh. They a
 
 - Tesla Mod — CAN-bus research project for Flipper Zero and ESP32: https://github.com/hypery11/flipper-tesla-fsd. Removed from the recommended directory because the project advertises disabling driver-monitoring and other safety-related functionality. Do not defeat vehicle security or safety systems.
 
+## Retired from active development listings
+
+- TeslaJS — https://github.com/mseminatore/TeslaJS. MIT-licensed unofficial API client; GitHub metadata showed last push September 26, 2024, checked December 25, 2026. Current endpoint and vehicle compatibility not verified. Prefer Fleet API for new integrations.
+
 [Return to Awesome Tesla](README.md)

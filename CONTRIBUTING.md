@@ -1,37 +1,47 @@
 # Contributing to Awesome Tesla
 
-Thank you for helping maintain a useful, independent directory of Tesla resources.
+Thank you for helping maintain a useful, independent directory of resources for Tesla vehicles, owners and developers.
 
 ## Submit a resource
 
-1. Search the [README](README.md) and existing [pull requests](https://github.com/rjohnson3/awesome-tesla/pulls) to avoid duplicates.
-2. Fork the repository and add one resource to the most relevant category.
-3. Use a canonical HTTPS link when available and a concise, factual description.
-4. Open a pull request explaining the resource's value and how you verified it.
+1. Search [the directory](README.md), [legacy resources](LEGACY.md) and [open pull requests](https://github.com/rjohnson3/awesome-tesla/pulls) to avoid duplicates.
+2. Use the [new resource issue form](https://github.com/rjohnson3/awesome-tesla/issues/new/choose), or fork and add one entry to the canonical [data/resources.json](data/resources.json). Copy the structure of a similar entry. Leave unknown facts explicit instead of guessing.
+3. Supply primary source URLs for pricing, credentials and scopes, privacy and compatibility. Explain what you personally tested (if anything) and disclose your affiliation. Do not grant broad Tesla access merely to verify a resource.
+4. Run `python3 scripts/build.py` and `python3 scripts/build.py --check`, then include the generated files in your PR. Do not manually edit generated README or site HTML. Python 3.10+; no packages required.
+5. Submit a pull request with the checklist.
 
-Example:
+Example (abbreviated; copy an existing entry for all required fields):
 
-```markdown
-- [Resource name](https://example.com/) - One factual sentence describing what it does, with pricing and material account requirements when relevant.
+```json
+{
+  "id": "example-resource",
+  "name": "Example resource",
+  "url": "https://example.com/",
+  "category": "charging",
+  "description": "Explain what the resource does factually.",
+  "platforms": ["Web"],
+  "pricing": "Unknown",
+  "access": "Unknown"
+}
 ```
+
+Maintain the original description and contributor attribution in Git history. Review status may be set to `documentation-reviewed` only after a maintainer has checked the cited sources; otherwise use `existing-listing` without a review date. Keep `updated_on` and `added_on` accurate. See [review standards](REVIEW.md) for the complete criteria.
 
 ## Review checklist
 
-- The resource is specifically useful to Tesla owners, enthusiasts or developers.
-- The destination loads and provides the functionality described; include tested vehicle models, software, platform or region when known.
-- Disclose free tiers, paid plans, required subscriptions and material limitations; avoid unverified guarantees or marketing claims.
-- Disclose whether Tesla, Google, Spotify or another account is required, any vehicle command or location permissions, virtual key pairing, and link the privacy policy when personal data is processed.
-- Identify source code and its license when claiming open source. Do not imply official Tesla affiliation without evidence.
-- Link directly to the project; no affiliate, referral or tracking links. Creators and commercial providers are welcome, but disclose any affiliation in the PR.
-- Do not promote distracted driving, playing games or viewing video on driver-visible screens in motion, safety-system bypasses, account abuse, or unauthorized access. Entertainment listings must be for parked use.
-- Don't include sensitive screenshots, tokens, personal data or credentials.
+- The resource is legitimate and specifically useful to Tesla owners, enthusiasts or developers. Give evidence of publisher identity, current functionality, compatibility, region and firmware where applicable.
+- Disclose free tiers, subscriptions, API or hardware costs and important limitations; avoid marketing superlatives.
+- Document Tesla, Google, Spotify or other sign-in, vehicle commands, location, virtual keys, and other requested permissions. Prefer least privilege and official Tesla authorization.
+- Supply a privacy/security policy or documented data-handling behavior. Identify sensitive data and where it is processed; avoid unverifiable privacy claims.
+- Use canonical URLs without affiliate, referral or tracking parameters. For software, cite source and applicable license before claiming open source.
+- Never promote distracting in-motion entertainment, safety-system bypasses, unauthorized vehicle access or unsafe electrical/vehicle modifications. Browser entertainment is for safely parked use.
+- Never provide account credentials, tokens, private footage, personal data, VINs or sensitive screenshots.
+- Explain any relationship with the provider. A listing is not independent certification or endorsement.
 
-Maintainers may revise wording, move an entry, request evidence, or decline a listing. Listings are not independent security certifications.
+## Maintenance
+
+[Report a correction](https://github.com/rjohnson3/awesome-tesla/issues/new/choose) or submit a focused PR for changed terms, outdated compatibility, dead links and safety/privacy concerns. The weekly automated audit reports potentially broken links and stale source repositories; a maintainer reviews findings before modifying the catalog. Preserve discontinued or unverified resources in [LEGACY.md](LEGACY.md).
 
 ## Licensing
 
-By submitting new original material, you agree to make it available under the [Creative Commons Attribution 4.0 International license](LICENSE) and confirm that you are authorized to grant that permission. Respect the scope and third-party exclusions described in [NOTICE.md](NOTICE.md). Do not submit copyrighted material you do not have permission to license.
-
-## Corrections and maintenance
-
-Please [open an issue](https://github.com/rjohnson3/awesome-tesla/issues/new) or submit a focused PR for changed prices, privacy concerns, dead links and outdated compatibility claims. Older, shut-down or currently unverified resources may be retained in [LEGACY.md](LEGACY.md) rather than removed from the project's history.
+By submitting new original material, you agree to make it available under the [Creative Commons Attribution 4.0 International license](LICENSE), and confirm that you are authorized to grant it. Respect the scope and third-party exclusions in [NOTICE.md](NOTICE.md). Do not submit copyrighted material you do not have permission to license.
