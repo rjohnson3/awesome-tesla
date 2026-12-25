@@ -56,6 +56,7 @@ Want to contribute? Fork this repository, add your resources and send us a PR.
  - [Kinetic Tesla Screens](http://www.kinetic.com/teslascreens/) - Cool screens for Tesla browser such as Kitt & The Matrix and more.
  - [Tesla Chargers](https://tesla-chargers.com) - Find nearby Superchargers with stall counts, peak charging speeds, amenities and directions.
  - [Lyriso](https://lyriso.app/) - Free synchronized lyrics for compatible Tesla media sources, including Spotify and Apple Music. Tesla account authorization required; virtual key pairing may be needed. Trip estimates enabled by default. For parked use only. ([Privacy](https://lyriso.app/privacy))
+ - [ViewIn](https://viewin.net/) - Freemium browser-based media player for live TV, radio, podcasts, streaming services and personal media libraries (including IPTV, Plex and Jellyfin). Google sign-in required; optional battery checks require Tesla authorization. For parked use only. ([Privacy](https://viewin.net/privacy))
 
 
 ## Web Apps
