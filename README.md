@@ -7,7 +7,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/rjohnson3/awesome-tesla?style=flat&logo=github)](https://github.com/rjohnson3/awesome-tesla/stargazers) [![GitHub forks](https://img.shields.io/github/forks/rjohnson3/awesome-tesla?style=flat)](https://github.com/rjohnson3/awesome-tesla/forks) [![Last commit](https://img.shields.io/github/last-commit/rjohnson3/awesome-tesla)](https://github.com/rjohnson3/awesome-tesla/commits) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/rjohnson3/awesome-tesla/pulls)
 
-**56 resources** · **13 categories** · **28 documentation-reviewed entries** · Catalog updated 2026-12-25
+**57 resources** · **13 categories** · **28 documentation-reviewed entries** · Catalog updated 2026-12-31
 
 [Searchable website (setup)](SITE.md) · [Download JSON](data/resources.json) · [Suggest a resource](CONTRIBUTING.md) · [Review standards](REVIEW.md)
 
@@ -28,7 +28,7 @@
 
 - [Official Tesla resources](#official-tesla-resources) (6)
 - [Charging and trip planning](#charging-and-trip-planning) (5)
-- [Vehicle monitoring and analytics](#vehicle-monitoring-and-analytics) (6)
+- [Vehicle monitoring and analytics](#vehicle-monitoring-and-analytics) (7)
 - [Trip journals and family sharing](#trip-journals-and-family-sharing) (2)
 - [In-car browser apps](#in-car-browser-apps) (5)
 - [Dashcam and vehicle care](#dashcam-and-vehicle-care) (3)
@@ -44,6 +44,7 @@
 
 ## Recently added
 
+- [Frontpane: Dash for Tesla](#vehicle-monitoring-and-analytics) — 2026-12-31
 - [Tesla Powerwall owner documents](#home-energy-and-automation) — 2026-12-25
 - [Tesla Wall Connector](#home-energy-and-automation) — 2026-12-25
 - [Tesla Light Show](#digital-customization) — 2026-12-25
@@ -53,7 +54,6 @@
 - [evcc](#home-energy-and-automation) — 2026-12-25
 - [Teslemetry](#development-and-data) — 2026-12-25
 - [Home Assistant — Tesla Fleet](#home-energy-and-automation) — 2026-12-25
-- [PlugShare](#charging-and-trip-planning) — 2026-12-25
 
 ## How to read this directory
 
@@ -95,6 +95,8 @@ Plan charging stops and verify a compatible charger before leaving.
 
 Vehicle statistics, battery estimates, charging history and alerts.
 
+- **[Frontpane: Dash for Tesla](https://apps.apple.com/us/app/frontpane-dash-for-tesla/id6829804592)** — Shows speed, gear, battery and range for Model 3 and Model Y on an iPhone. It pairs once as a Bluetooth phone key confirmed with the key card and only reads data from the car.  
+  *Freemium · iOS · No account · Parked setup · Existing listing* · [Privacy/security](https://products.omray.dev/frontpane/privacy/)
 - **[Stats for Tesla](https://apps.apple.com/us/app/stats-for-tesla-model-s-x-3/id1191100729)** — Vehicle statistics and monitoring for iOS.  
   *Unknown · iOS · Unknown · Existing listing*
 - **[TeslaFi](https://www.teslafi.com/)** — Cloud-based trip and charging history, vehicle statistics, and optional scheduled commands using the official Fleet API.  

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Awesome Tesla",
   "description": "An independent, curated directory of Tesla apps, charging, vehicle analytics, customization, energy and developer resources.",
-  "updated_on": "2026-12-25",
+  "updated_on": "2026-12-31",
   "categories": [
     {
       "id": "official",
@@ -2131,6 +2131,48 @@
         ]
       },
       "added_on": "2026-12-25"
+    },
+    {
+      "id": "frontpane",
+      "name": "Frontpane: Dash for Tesla",
+      "url": "https://apps.apple.com/us/app/frontpane-dash-for-tesla/id6829804592",
+      "category": "monitoring",
+      "description": "Shows speed, gear, battery and range for Model 3 and Model Y on an iPhone. It pairs once as a Bluetooth phone key confirmed with the key card and only reads data from the car.",
+      "platforms": [
+        "iOS"
+      ],
+      "pricing": "Freemium",
+      "price_note": "Free; Pro $3.99/month, $24.99/year or $59.99 once (US App Store).",
+      "access": "None",
+      "auth": "Bluetooth key pairing on the car, confirmed with the key card. No Tesla account or Fleet API, and no vehicle commands.",
+      "handling": "Local",
+      "privacy_note": "App Store privacy label says Data Not Collected; the developer's policy says data and the phone key stay on the iPhone.",
+      "privacy_url": "https://products.omray.dev/frontpane/privacy/",
+      "compatibility": "Model 3 and Model Y; iPhone with iOS 17 or later.",
+      "cautions": [
+        "Parked setup"
+      ],
+      "open_source": null,
+      "official": false,
+      "review": {
+        "status": "existing-listing",
+        "date": null,
+        "sources": [
+          {
+            "label": "Project or publisher",
+            "url": "https://apps.apple.com/us/app/frontpane-dash-for-tesla/id6829804592"
+          },
+          {
+            "label": "Privacy or security",
+            "url": "https://products.omray.dev/frontpane/privacy/"
+          },
+          {
+            "label": "Support",
+            "url": "https://products.omray.dev/frontpane/support/"
+          }
+        ]
+      },
+      "added_on": "2026-12-31"
     }
   ]
 }
